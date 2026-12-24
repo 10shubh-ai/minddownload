@@ -1,7 +1,7 @@
 /* ---------- one hero button, the right file for this OS ---------- */
 (() => {
   const REL = "https://github.com/10shubh-ai/minddownload/releases/latest/download/";
-  const MAC = { href: REL + "MindDownload-Mac-arm64.zip", label: "Download for macOS", fine: "Free · macOS 14+ · Apple Silicon · 2.4 MB" };
+  const MAC = { href: REL + "MindDownload-Mac-arm64.zip", label: "Download for macOS", fine: "Free · macOS 14+ · Apple Silicon · 2.5 MB" };
   const WIN = { href: REL + "MindDownload-Setup-x64.exe", label: "Download for Windows", fine: "Free · Windows 10 & 11 · 64-bit · 70 MB" };
   const btn = document.getElementById("dl"), label = document.getElementById("dl-label");
   const fine = document.getElementById("dl-fine"), alt = document.getElementById("dl-alt");
