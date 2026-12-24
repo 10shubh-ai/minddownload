@@ -176,8 +176,29 @@
       <ol class="steps">
         <li class="step tilt-card reveal" data-tilt="8"><span class="n">1</span><h3>Download &amp; install</h3><p class="os-mac">Open <code>MindDownload-Mac-arm64.zip</code> and drag <b>MindDownload.app</b> into Applications.</p><p class="os-win">Run <code>MindDownload-Setup-x64.exe</code>. It installs for your user only, no admin needed. A portable <code>.zip</code> is on the releases page.</p></li>
         <li class="step tilt-card reveal" data-tilt="8"><span class="n">2</span><h3>First launch</h3><p class="os-mac">The app isn't notarized yet. <b>Right-click → Open</b>, then confirm. You only need to do this once.</p><p class="os-win">The app isn't code-signed yet, so SmartScreen may warn you. Click <b>More info → Run anyway</b>. You only need to do this once.</p></li>
-        <li class="step tilt-card reveal" data-tilt="8"><span class="n">3</span><h3>Connect browsers</h3><p>In Settings, choose <b>Connect browsers</b> and load the bundled extension. Downloads now land in MindDownload.</p></li>
+        <li class="step tilt-card reveal" data-tilt="8"><span class="n">3</span><h3>Connect browsers</h3><p>In Settings, choose <b>Connect browsers</b> and load the bundled extension. Downloads now land in MindDownload.</p><a class="step-link os-win" href="#extension">Show me how ↓</a></li>
       </ol>
+
+      <div class="guide reveal" id="extension">
+        <div class="guide-head">
+          <span class="kicker">Windows · Chrome, Edge, Brave</span>
+          <h3>Add the browser extension</h3>
+          <p>It comes with the app, so there is nothing extra to download. You add it to your browser once.</p>
+        </div>
+        <ol class="guide-steps">
+          <li><b>Install and open MindDownload.</b> Run <code>MindDownload-Setup-x64.exe</code> first. The extension needs the app.</li>
+          <li><b>Click Settings → Connect browsers…</b> This links the app to your browser and opens the <code>Extensions</code> folder.</li>
+          <li><b>Open your browser's extensions page.</b> Type this in the address bar: <code>chrome://extensions</code>, <code>edge://extensions</code> or <code>brave://extensions</code></li>
+          <li><b>Turn on Developer mode,</b> then click <b>Load unpacked</b>.</li>
+          <li><b>Choose the <code>chromium</code> folder</b> inside <code>Extensions</code>. Can't find it? Paste this path: <code>%LOCALAPPDATA%\Programs\MindDownload\Extensions\chromium</code></li>
+          <li><b>Restart the browser</b> and download any file. A small MindDownload card appears.</li>
+        </ol>
+        <div class="guide-foot">
+          <p><b>Can't find the folder?</b> Download the extension, right-click it and choose <b>Extract All</b>, then pick the extracted folder in step 5. Keep that folder: the extension stops working if you move or delete it.</p>
+          <a class="btn-ghost" href="downloads/MindDownload-Extension.zip" download>Download extension (.zip)</a>
+          <p><b>Firefox:</b> open <code>about:debugging#/runtime/this-firefox</code>, click <b>Load Temporary Add-on</b> and choose <code>Extensions\firefox\manifest.json</code>. Firefox removes it when it closes, so you add it again each time.</p>
+        </div>
+      </div>
     </section>
 
     <!-- FINAL CTA -->
